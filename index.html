@@ -1,0 +1,2338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>2026 PH Commercial Law Bar Reviewer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a472a;
+            --primary-light: #2d5a3d;
+            --secondary: #d4af37;
+            --bg-main: #f8f9fa;
+            --bg-card: #ffffff;
+            --text-primary: #1a1a1a;
+            --text-secondary: #4a4a4a;
+            --border: #e0e0e0;
+            --shadow: rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            padding-bottom: 70px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 12px 1%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px var(--shadow);
+        }
+
+        .header h1 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        .header p {
+            font-size: 0.7rem;
+            opacity: 0.95;
+            margin-top: 2px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: white;
+            border-bottom: 2px solid var(--border);
+            position: sticky;
+            top: 52px;
+            z-index: 99;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .nav-tab {
+            flex: 1;
+            min-width: 120px;
+            padding: 12px 8px;
+            text-align: center;
+            border: none;
+            background: white;
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+            white-space: nowrap;
+        }
+
+        .nav-tab.active {
+            color: var(--primary);
+            border-bottom-color: var(--secondary);
+            background: #f0f7f3;
+        }
+
+        .content {
+            padding: 1%;
+            max-width: 100%;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: var(--bg-card);
+            border-radius: 8px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 4px var(--shadow);
+            overflow: hidden;
+        }
+
+        .card-header {
+            background: linear-gradient(to right, var(--primary), var(--primary-light));
+            color: white;
+            padding: 10px 1%;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+
+        .card-header:active {
+            background: var(--primary-light);
+        }
+
+        .toggle-icon {
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+
+        .card-header.expanded .toggle-icon {
+            transform: rotate(180deg);
+        }
+
+        .card-body {
+            padding: 1%;
+            font-size: 0.8rem;
+            line-height: 1.7;
+            display: none;
+            color: var(--text-primary);
+        }
+
+        .card-body.show {
+            display: block;
+        }
+
+        .subtopic {
+            margin: 12px 0;
+            padding: 10px;
+            background: #f8f9fa;
+            border-left: 3px solid var(--secondary);
+            border-radius: 4px;
+        }
+
+        .subtopic-title {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 6px;
+            font-size: 0.82rem;
+        }
+
+        .definition {
+            background: #fff8e1;
+            padding: 10px;
+            border-left: 3px solid var(--secondary);
+            margin: 8px 0;
+            border-radius: 4px;
+            font-size: 0.78rem;
+        }
+
+        .key-point {
+            background: #e8f5e9;
+            padding: 8px;
+            margin: 6px 0;
+            border-radius: 4px;
+            font-size: 0.78rem;
+        }
+
+        .case-law {
+            background: #e3f2fd;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 4px;
+            border-left: 3px solid #2196F3;
+            font-size: 0.78rem;
+        }
+
+        .case-name {
+            font-weight: 700;
+            color: #1565c0;
+            margin-bottom: 4px;
+        }
+
+        .enumeration {
+            margin-left: 15px;
+            margin-top: 6px;
+        }
+
+        .enumeration li {
+            margin-bottom: 6px;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #fef5e7 0%, #fef5e7 100%);
+            padding: 2px 4px;
+            font-weight: 600;
+            border-radius: 2px;
+        }
+
+        .search-bar {
+            padding: 1%;
+            background: white;
+            position: sticky;
+            top: 104px;
+            z-index: 98;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 2px solid var(--border);
+            border-radius: 25px;
+            font-size: 0.85rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .search-input:focus {
+            border-color: var(--primary);
+        }
+
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            display: flex;
+            justify-content: space-around;
+            padding: 8px 0;
+            border-top: 1px solid var(--border);
+            box-shadow: 0 -2px 8px var(--shadow);
+        }
+
+        .bottom-nav-item {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 6px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.7rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .bottom-nav-item.active {
+            color: var(--primary);
+        }
+
+        .bottom-nav-icon {
+            font-size: 1.3rem;
+            margin-bottom: 2px;
+        }
+
+        .progress-bar {
+            height: 4px;
+            background: var(--secondary);
+            width: 0%;
+            transition: width 0.3s;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        }
+
+        @media (max-width: 360px) {
+            .header h1 { font-size: 0.8rem; }
+            .nav-tab { font-size: 0.7rem; min-width: 100px; }
+            .card-header { font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>2026 Philippines Commercial Law - Bar Reviewers</h1>
+        <p>Comprehensive Review Materials</p>
+    </div>
+
+    <div class="nav-tabs" id="mainTabs">
+        <button class="nav-tab active" data-section="divina">Divina's Compendious</button>
+        <button class="nav-tab" data-section="miravite">Miravite's Reviewer</button>
+        <button class="nav-tab" data-section="sundiang">Sundiang-Aquino</button>
+        <button class="nav-tab" data-section="notes">My Notes</button>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" class="search-input" id="searchInput" placeholder="Search topics, cases, definitions...">
+    </div>
+
+    <div class="content">
+        <!-- DIVINA'S COMPENDIOUS SECTION -->
+        <div class="section active" id="divina">
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>I. GENERAL PROVISIONS</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Commercial Law - Definition</div>
+                        <div class="definition">
+                            <span class="highlight">Commercial Law</span> is that branch of private law which regulates transactions between merchants, or those engaged in commerce or trade. It includes laws on obligations and contracts, partnerships, agency, sales, credit transactions, negotiable instruments, and transportation.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Sources of Commercial Law</div>
+                        <ul class="enumeration">
+                            <li><strong>Civil Code</strong> - Books IV and V (Obligations and Contracts, Partnership)</li>
+                            <li><strong>Code of Commerce</strong> - Remaining provisions not repealed</li>
+                            <li><strong>Special Laws</strong> - Corporation Code, Securities Regulation Code, Negotiable Instruments Law, Insurance Code</li>
+                            <li><strong>Customs and Usages</strong> - Trade practices and mercantile customs</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Key Principle:</strong> In matters of commerce, the Code of Commerce is suppletory to the Civil Code. Special laws prevail over general laws.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>II. LAW ON PARTNERSHIP</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Definition and Characteristics</div>
+                        <div class="definition">
+                            A <span class="highlight">partnership</span> is a contract whereby two or more persons bind themselves to contribute money, property, or industry to a common fund, with the intention of dividing the profits among themselves. (Art. 1767)
+                        </div>
+                        
+                        <div class="key-point">
+                            <strong>Essential Elements:</strong>
+                            <ul class="enumeration">
+                                <li>Two or more persons with capacity</li>
+                                <li>Mutual contribution of money, property, or industry</li>
+                                <li>Lawful object or purpose</li>
+                                <li>Primary purpose to obtain profits</li>
+                                <li>Intention to divide profits</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Kinds of Partnership</div>
+                        <ul class="enumeration">
+                            <li><strong>Universal Partnership</strong> - of all present property, or of all profits</li>
+                            <li><strong>Particular Partnership</strong> - determinate things, their use or fruits, or specific undertaking</li>
+                            <li><strong>General Partnership</strong> - all liable beyond contribution</li>
+                            <li><strong>Limited Partnership</strong> - limited partners liable only to extent of contribution</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Yulo v. Yang Chiao Cheng (1961)</div>
+                        A partnership may exist even without a written agreement. The existence of partnership is determined by the intention of the parties and their conduct showing joint ownership and sharing of profits.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>III. LAW ON SALES</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Contract of Sale - Definition</div>
+                        <div class="definition">
+                            A <span class="highlight">contract of sale</span> is one whereby one party (vendor/seller) obligates himself to transfer the ownership of and deliver a determinate thing, and the other (vendee/buyer) to pay therefor a price certain in money or its equivalent. (Art. 1458)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Essential Elements</div>
+                        <ul class="enumeration">
+                            <li><strong>Consent</strong> - meeting of minds on object and price</li>
+                            <li><strong>Object</strong> - determinate thing (licit, possible, within commerce)</li>
+                            <li><strong>Price</strong> - certain in money or its equivalent</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Transfer of Ownership</div>
+                        <div class="key-point">
+                            <strong>General Rule:</strong> Ownership is transferred upon <span class="highlight">delivery</span> of the thing sold (traditio).
+                            <br><br>
+                            <strong>Exception:</strong> In sale of generic things, ownership transfers when the things are individualized or made specific.
+                        </div>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Radio Communications of the Philippines v. IAC (1990)</div>
+                        The test to distinguish between a contract of sale and contract to sell: In a contract of sale, the title passes to the buyer upon delivery. In a contract to sell, ownership is retained by the seller until full payment of the price.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Remedies of Unpaid Seller</div>
+                        <ul class="enumeration">
+                            <li><strong>Against the Goods:</strong> Lien, stoppage in transitu, resale</li>
+                            <li><strong>Against the Buyer:</strong> Action for price, damages for non-acceptance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>IV. NEGOTIABLE INSTRUMENTS LAW</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Negotiable Instrument - Definition</div>
+                        <div class="definition">
+                            A <span class="highlight">negotiable instrument</span> is a written contract for the payment of money which complies with the requirements of Section 1 of the Negotiable Instruments Law, and is transferred by negotiation.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Requisites of Negotiability (Sec. 1, NIL)</div>
+                        <ul class="enumeration">
+                            <li>Must be in <strong>writing</strong> and <strong>signed</strong> by maker or drawer</li>
+                            <li>Contains <strong>unconditional promise or order</strong> to pay</li>
+                            <li><strong>Sum certain in money</strong></li>
+                            <li>Payable on <strong>demand or at a fixed/determinable future time</strong></li>
+                            <li>Payable to <strong>order or bearer</strong></li>
+                            <li>Drawee must be <strong>named or indicated with certainty</strong> (for bills of exchange)</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Types of Negotiable Instruments:</strong>
+                        <ul class="enumeration">
+                            <li><strong>Promissory Note</strong> - unconditional promise by maker to pay</li>
+                            <li><strong>Bill of Exchange</strong> - unconditional order by drawer to drawee to pay</li>
+                            <li><strong>Check</strong> - bill of exchange drawn on a bank payable on demand</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Sesbreño v. CA (1999)</div>
+                        A holder in due course takes the instrument free from defenses available to prior parties. He holds it free from any defect of title of prior parties and free from personal defenses available to prior parties among themselves.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Holder in Due Course - Requisites</div>
+                        <ul class="enumeration">
+                            <li>Instrument is <strong>complete and regular</strong> on its face</li>
+                            <li>Became holder <strong>before maturity</strong></li>
+                            <li>Took it in <strong>good faith</strong> and for <strong>value</strong></li>
+                            <li>At the time of negotiation, had <strong>no notice</strong> of infirmity or defect</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>V. CORPORATION LAW</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Corporation - Definition</div>
+                        <div class="definition">
+                            A <span class="highlight">corporation</span> is an artificial being created by operation of law, having the right of succession and the powers, attributes and properties expressly authorized by law or incident to its existence. (Sec. 2, Corporation Code)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Attributes of a Corporation</div>
+                        <ul class="enumeration">
+                            <li><strong>Artificial Being</strong> - created by law, not natural person</li>
+                            <li><strong>Right of Succession</strong> - existence independent of stockholders/members</li>
+                            <li><strong>Limited Powers</strong> - only those granted by law and articles</li>
+                            <li><strong>Separate Juridical Personality</strong> - distinct from stockholders/officers</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Doctrine of Piercing the Corporate Veil:</strong> When the corporate fiction is used to defeat public convenience, justify wrong, protect fraud, or defend crime, the law will regard the corporation as an association of persons.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Concept Builders, Inc. v. NLRC (1994)</div>
+                        The corporate veil may be pierced when it is used to evade a just and due obligation, to justify a wrong, to shield fraud, or to perpetrate a crime. The test is whether the separate corporate personality was used to defeat public convenience, justify wrong, protect fraud, or defend crime.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Corporate Powers</div>
+                        <ul class="enumeration">
+                            <li><strong>Express Powers</strong> - stated in Corporation Code and Articles of Incorporation</li>
+                            <li><strong>Implied Powers</strong> - necessary to carry out express powers</li>
+                            <li><strong>Incidental Powers</strong> - inherent in corporations by nature</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MIRAVITE'S SECTION -->
+        <div class="section" id="miravite">
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>I. AGENCY</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Contract of Agency - Nature</div>
+                        <div class="definition">
+                            By the <span class="highlight">contract of agency</span>, a person binds himself to render some service or to do something in representation or on behalf of another, with the consent or authority of the latter. (Art. 1868)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Essential Elements</div>
+                        <ul class="enumeration">
+                            <li><strong>Consent</strong> - principal and agent</li>
+                            <li><strong>Object</strong> - execution of juridical act</li>
+                            <li><strong>Cause/Consideration</strong> - may be gratuitous or remunerative</li>
+                            <li><strong>Agent acts in behalf of principal</strong></li>
+                            <li><strong>Agent acts within authority</strong></li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Kinds of Agency:</strong>
+                        <ul class="enumeration">
+                            <li><strong>Express</strong> - oral or written</li>
+                            <li><strong>Implied</strong> - deduced from acts/conduct</li>
+                            <li><strong>General</strong> - all business of principal</li>
+                            <li><strong>Special</strong> - specific transactions only</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Philippine National Bank v. CA (1996)</div>
+                        Agency may be oral unless the law requires a specific form. The acts of an agent beyond his authority do not bind the principal, unless the principal ratifies them, expressly or impliedly.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Modes of Termination</div>
+                        <ul class="enumeration">
+                            <li>Revocation by principal</li>
+                            <li>Withdrawal by agent</li>
+                            <li>Death, insanity, insolvency of principal or agent</li>
+                            <li>Dissolution of partnership/corporation (principal or agent)</li>
+                            <li>Accomplishment of object</li>
+                            <li>Expiration of period</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>II. TRUST RECEIPTS LAW (P.D. 115)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Trust Receipt - Definition</div>
+                        <div class="definition">
+                            A <span class="highlight">trust receipt</span> is an arrangement whereby the bank releases goods, documents or instruments to the borrower-importer in trust, with the obligation to sell or dispose of the goods and remit the proceeds or return the goods if unsold.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Parties to Trust Receipt Transaction</div>
+                        <ul class="enumeration">
+                            <li><strong>Entruster</strong> - usually a bank or financial institution</li>
+                            <li><strong>Entrustee</strong> - importer or buyer who receives goods in trust</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Obligations of Entrustee:</strong>
+                        <ul class="enumeration">
+                            <li>Hold goods in trust for entruster</li>
+                            <li>Sell or dispose of goods</li>
+                            <li>Remit proceeds to entruster</li>
+                            <li>Return goods if not sold</li>
+                            <li>Keep goods separate and identifiable</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Ong v. CA (1999)</div>
+                        Failure of entrustee to turn over the proceeds of the sale or to return the goods constitutes estafa under Article 315(1)(b) of the Revised Penal Code. Criminal liability arises from violation of the trust receipt agreement.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>III. TRANSPORTATION LAW</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Common Carrier - Definition</div>
+                        <div class="definition">
+                            <span class="highlight">Common carriers</span> are persons, corporations, firms or associations engaged in the business of carrying or transporting passengers or goods or both, by land, water, or air, for compensation, offering their services to the public. (Art. 1732)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Characteristics of Common Carriers</div>
+                        <ul class="enumeration">
+                            <li>Engaged in the <strong>business</strong> of transporting</li>
+                            <li>For <strong>compensation</strong></li>
+                            <li>Offer services to the <strong>public</strong></li>
+                            <li>Transport passengers, goods, or both</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Extraordinary Diligence Required:</strong> Common carriers are bound to observe extraordinary diligence in the vigilance over the goods transported (Art. 1733). This is higher than the diligence of a good father of a family.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">De Guzman v. CA (1991)</div>
+                        The extraordinary responsibility of common carriers lasts from the time the goods are unconditionally placed in their possession until delivered to the consignee or his agent. The carrier cannot escape liability by proving exercise of extraordinary diligence unless it can show the loss was due to an excepted cause.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Exceptions to Liability (Art. 1734)</div>
+                        <ul class="enumeration">
+                            <li>Flood, storm, earthquake, lightning, or other natural disaster</li>
+                            <li>Act of public enemy in war</li>
+                            <li>Act or omission of shipper or owner of goods</li>
+                            <li>Character of goods or defects in packing</li>
+                            <li>Order of public authority</li>
+                        </ul>
+                        <div class="key-point">
+                            Note: Carrier must prove the presence of any excepted cause AND that it exercised due diligence to prevent/minimize the loss.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>IV. INSURANCE LAW</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Insurance Contract - Definition</div>
+                        <div class="definition">
+                            An <span class="highlight">insurance contract</span> is an agreement whereby one undertakes for a consideration to indemnify another against loss, damage or liability arising from an unknown or contingent event. (Sec. 2, Insurance Code)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Elements of Insurance Contract</div>
+                        <ul class="enumeration">
+                            <li><strong>Insurable Interest</strong> - legal or equitable interest in property/life</li>
+                            <li><strong>Risk</strong> - contingent or unknown event</li>
+                            <li><strong>Premium</strong> - consideration paid by insured</li>
+                            <li><strong>Contract</strong> - meeting of minds (consensual)</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Principle of Indemnity:</strong> Insurance is a contract of indemnity. The insured cannot recover more than the actual loss sustained.
+                        <br><br>
+                        <strong>Exception:</strong> Life insurance is not a contract of indemnity. The insured may recover the full amount regardless of actual loss.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Philamcare Health Systems v. CA (2000)</div>
+                        Insurable interest in property insurance must exist at the time of loss. In life insurance, insurable interest must exist at the time the policy is issued, but need not exist at the time of loss.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Principles of Insurance</div>
+                        <ul class="enumeration">
+                            <li><strong>Utmost Good Faith</strong> - uberrima fides</li>
+                            <li><strong>Insurable Interest</strong> - must have legal interest in subject matter</li>
+                            <li><strong>Indemnity</strong> - compensation for actual loss</li>
+                            <li><strong>Subrogation</strong> - insurer steps into shoes of insured</li>
+                            <li><strong>Contribution</strong> - sharing of loss among insurers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUNDIANG-AQUINO SECTION -->
+        <div class="section" id="sundiang">
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>I. INTELLECTUAL PROPERTY LAW</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Intellectual Property Rights - Overview</div>
+                        <div class="definition">
+                            <span class="highlight">Intellectual Property Rights (IPR)</span> refer to rights granted to persons over creations of the mind. They give the creator exclusive rights over the use of his creation for a certain period. Governed by R.A. 8293 (Intellectual Property Code of the Philippines).
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Types of Intellectual Property</div>
+                        <ul class="enumeration">
+                            <li><strong>Copyright</strong> - literary and artistic works</li>
+                            <li><strong>Patents</strong> - inventions (product or process)</li>
+                            <li><strong>Trademarks</strong> - signs capable of distinguishing goods/services</li>
+                            <li><strong>Industrial Designs</strong> - ornamental or aesthetic aspect</li>
+                            <li><strong>Trade Secrets</strong> - confidential business information</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Duration of Protection:</strong>
+                        <ul class="enumeration">
+                            <li>Copyright: Life of author + 50 years</li>
+                            <li>Patent: 20 years from filing date</li>
+                            <li>Trademark: 10 years, renewable indefinitely</li>
+                            <li>Industrial Design: 5 years, renewable for 2 terms of 5 years each</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Columbia Pictures v. CA (1996)</div>
+                        Copyright protection extends to original intellectual creations. The moment the creation is made, copyright protection attaches automatically without need of registration. Registration merely creates a prima facie presumption of validity.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>II. BANKING LAWS</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">General Banking Law (R.A. 8791)</div>
+                        <div class="definition">
+                            The <span class="highlight">General Banking Law</span> governs the organization and operations of banks in the Philippines. It aims to promote safe and sound banking system conducive to sustained economic growth.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Types of Banks</div>
+                        <ul class="enumeration">
+                            <li><strong>Universal Banks</strong> - perform all banking functions, investment house and quasi-banking</li>
+                            <li><strong>Commercial Banks</strong> - accept deposits, grant loans, invest in securities</li>
+                            <li><strong>Thrift Banks</strong> - savings and mortgage banks, private development banks</li>
+                            <li><strong>Rural Banks</strong> - provide credit facilities to farmers and merchants</li>
+                            <li><strong>Cooperative Banks</strong> - organized by cooperatives</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Secrecy of Bank Deposits (R.A. 1405):</strong> All deposits of whatever nature with banks are absolutely confidential and may not be examined, inquired or looked into.
+                        <br><br>
+                        <strong>Exceptions:</strong>
+                        <ul class="enumeration">
+                            <li>Written permission of depositor</li>
+                            <li>Impeachment cases</li>
+                            <li>Court order in bribery/dereliction cases</li>
+                            <li>Deposit is subject of litigation</li>
+                            <li>Anti-Money Laundering Act cases</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Ejercito v. Sandiganbayan (2001)</div>
+                        The law on secrecy of bank deposits yields to the constitutional right of the accused to compel attendance of witnesses and production of evidence in his behalf. Where the account is clearly in the name of the accused, he can compel production of bank records.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>III. SECURITIES REGULATION CODE (R.A. 8799)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Securities - Definition</div>
+                        <div class="definition">
+                            <span class="highlight">Securities</span> are shares, stocks, bonds, debentures, notes, evidences of indebtedness, asset-backed securities, commercial papers, and other instruments as may be determined by the SEC. (Sec. 3.1, SRC)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Registration of Securities</div>
+                        <div class="key-point">
+                            <strong>General Rule:</strong> Securities must be registered with the SEC before they may be sold or offered for sale to the public.
+                            <br><br>
+                            <strong>Purpose:</strong> To protect the public by ensuring full and fair disclosure of material information.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Exempt Securities and Transactions</div>
+                        <ul class="enumeration">
+                            <li>Government securities</li>
+                            <li>Securities issued by government-owned corporations</li>
+                            <li>Certificates issued by receivers or trustees in bankruptcy</li>
+                            <li>Private offerings to not more than 19 persons</li>
+                            <li>Sales to institutional investors</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">SEC v. Prosperity.com (2003)</div>
+                        The Howey Test determines whether a transaction constitutes an investment contract: (1) investment of money, (2) in a common enterprise, (3) with expectation of profits, (4) solely from efforts of others. If all four elements are present, the instrument is a security requiring registration.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Insider Trading Prohibition</div>
+                        <div class="key-point">
+                            It is unlawful for an insider to sell or buy securities while in possession of material, non-public information. The purpose is to ensure fair and transparent markets and prevent unfair advantage.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>IV. CREDIT TRANSACTIONS</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Pledge - Definition</div>
+                        <div class="definition">
+                            By the contract of <span class="highlight">pledge</span>, the debtor (pledgor) delivers to the creditor (pledgee) movable property as security for the performance of a principal obligation. (Art. 2085, Civil Code)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Mortgage - Definition</div>
+                        <div class="definition">
+                            A <span class="highlight">mortgage</span> is a contract whereby the debtor (mortgagor) secures to the creditor (mortgagee) the fulfillment of a principal obligation, subjecting immovable property or real rights as security without divesting the debtor of ownership.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Essential Distinctions</div>
+                        <table style="width:100%; border-collapse: collapse; margin-top: 10px;">
+                            <tr style="background: var(--primary); color: white;">
+                                <th style="padding: 8px; border: 1px solid var(--border);">Feature</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Pledge</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Mortgage</th>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Object</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Movable property</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Immovable/real property</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Possession</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Delivered to creditor</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Remains with debtor</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Form</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">May be oral/written</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Must be in public instrument</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Registration</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Not required</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Required (Registry of Deeds)</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Servicewide Specialists v. IAC (1989)</div>
+                        A real estate mortgage must be constituted in a public instrument to be valid. Registration is necessary to bind third parties. Without registration, the mortgage is valid only between the parties but cannot affect third parties.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Chattel Mortgage (Act 1508)</div>
+                        <div class="definition">
+                            A <span class="highlight">chattel mortgage</span> is a contract by which personal property is recorded in the Chattel Mortgage Register as security for the performance of an obligation.
+                        </div>
+                        <div class="key-point">
+                            <strong>Essential Requisites:</strong>
+                            <ul class="enumeration">
+                                <li>Constituted on personal property</li>
+                                <li>Debtor retains possession</li>
+                                <li>Executed in a public instrument</li>
+                                <li>Registered in Chattel Mortgage Register</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>V. CARRIAGE OF GOODS BY SEA ACT (COGSA)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">COGSA - Overview</div>
+                        <div class="definition">
+                            The <span class="highlight">Carriage of Goods by Sea Act</span> (Commonwealth Act No. 65) governs the rights, responsibilities, liabilities and immunities arising from the transportation of goods by sea between Philippine ports and foreign ports.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Bill of Lading - Nature</div>
+                        <div class="key-point">
+                            A <span class="highlight">bill of lading</span> is a document issued by a carrier acknowledging receipt of cargo for shipment. It serves three functions:
+                            <ul class="enumeration">
+                                <li><strong>Receipt</strong> - evidence that carrier received goods</li>
+                                <li><strong>Contract</strong> - contains terms of carriage</li>
+                                <li><strong>Document of Title</strong> - represents ownership of goods</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Types of Bills of Lading</div>
+                        <ul class="enumeration">
+                            <li><strong>Clean Bill of Lading</strong> - no notation of damage or defect</li>
+                            <li><strong>Foul/Dirty Bill</strong> - contains notation of damage or shortage</li>
+                            <li><strong>Straight Bill</strong> - consigned to specific person (non-negotiable)</li>
+                            <li><strong>Order Bill</strong> - consigned to order (negotiable)</li>
+                            <li><strong>Bearer Bill</strong> - deliverable to bearer (negotiable)</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Package Limitation Rule:</strong> Carrier's liability is limited to $500 per package or customary freight unit, unless the shipper declares a higher value and pays additional freight.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Eastern Shipping Lines v. IAC (1987)</div>
+                        The package limitation doctrine under COGSA applies only if the shipper fails to declare the nature and value of the goods. If value is declared and higher freight paid, the carrier is liable for actual value. The one-year prescriptive period under COGSA is mandatory.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Prescriptive Period</div>
+                        <div class="key-point">
+                            Actions for loss or damage must be filed within <span class="highlight">one (1) year</span> from delivery of goods or from the date when goods should have been delivered. This period cannot be extended by agreement.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>VI. WAREHOUSE RECEIPTS LAW (Act No. 2137)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Warehouse Receipt - Definition</div>
+                        <div class="definition">
+                            A <span class="highlight">warehouse receipt</span> is a written acknowledgment by a warehouseman that he has received and holds certain goods for a person entitled thereto. It serves as evidence of title to the goods described therein.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Types of Warehouse Receipts</div>
+                        <ul class="enumeration">
+                            <li><strong>Negotiable Warehouse Receipt</strong> - states goods deliverable to bearer or to order of named person</li>
+                            <li><strong>Non-Negotiable Warehouse Receipt</strong> - states goods deliverable to depositor or specific person</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Negotiation of Warehouse Receipts</div>
+                        <div class="key-point">
+                            <strong>Negotiable Receipt:</strong> Transfer by endorsement + delivery (if to order) or by delivery alone (if to bearer)
+                            <br><br>
+                            <strong>Rights of Holder:</strong> A person to whom negotiable receipt is negotiated acquires title to goods, subject to certain terms stated in the receipt.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Warehouseman's Lien</div>
+                        <div class="key-point">
+                            A warehouseman has a lien on goods deposited for:
+                            <ul class="enumeration">
+                                <li>Storage charges</li>
+                                <li>Money advanced or interest</li>
+                                <li>Insurance, transportation, labor, and other charges</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Rizal Commercial Banking Corp. v. Commissioner of Internal Revenue (1999)</div>
+                        A warehouse receipt constitutes a document of title and is negotiable when by its terms the goods are deliverable to bearer or to the order of a named person. The mere issuance of a warehouse receipt does not transfer ownership; negotiation is required.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>VII. BULK SALES LAW (Art. 1484, Civil Code)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Bulk Sales - Definition</div>
+                        <div class="definition">
+                            <span class="highlight">Bulk sales</span> refer to the sale, not in ordinary course of business, of all or substantially all of the seller's inventory/equipment. The purpose is to protect creditors from fraudulent sales by the debtor.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Requirements for Valid Bulk Sale</div>
+                        <ul class="enumeration">
+                            <li><strong>Notice to Creditors</strong> - at least 10 days before taking possession or making payment</li>
+                            <li><strong>List of Creditors</strong> - seller must furnish buyer with list</li>
+                            <li><strong>Inventory</strong> - detailed list of property being sold</li>
+                            <li><strong>Good Faith</strong> - buyer must act in good faith</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Effect of Non-Compliance:</strong> Sale is fraudulent and void as to creditors of the seller. Creditors may levy execution on goods as if they were still seller's property.
+                        <br><br>
+                        <strong>Exception:</strong> Buyer who acts in good faith and without notice of non-compliance may be protected.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">When Bulk Sales Law Applies</div>
+                        <div class="key-point">
+                            The law applies only when:
+                            <ul class="enumeration">
+                                <li>Sale is NOT in ordinary course of business</li>
+                                <li>Involves substantially ALL inventory or equipment</li>
+                                <li>Seller has creditors at time of sale</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>VIII. FINANCING COMPANY ACT (R.A. 5980, as amended by R.A. 8556)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Financing Company - Definition</div>
+                        <div class="definition">
+                            A <span class="highlight">financing company</span> is primarily organized for the purpose of extending credit facilities through direct lending or purchasing receivables/installment papers.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Permissible Activities</div>
+                        <ul class="enumeration">
+                            <li><strong>Direct Lending</strong> - extend loans directly to customers</li>
+                            <li><strong>Discounting</strong> - purchase receivables, promissory notes, installment papers</li>
+                            <li><strong>Financial Leasing</strong> - lease equipment, machinery, real property</li>
+                            <li><strong>Factoring</strong> - purchase accounts receivable at discount</li>
+                            <li><strong>Auto/Equipment Financing</strong></li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Financial Leasing</div>
+                        <div class="definition">
+                            <span class="highlight">Financial leasing</span> is a mode of extending credit through a lease contract where the lessor purchases property based on lessee's specifications and leases it for a fixed period. At lease end, lessee has option to purchase.
+                        </div>
+                        <div class="key-point">
+                            <strong>Characteristics:</strong>
+                            <ul class="enumeration">
+                                <li>Lessor buys equipment as per lessee's choice</li>
+                                <li>Non-cancellable lease term</li>
+                                <li>Lessee responsible for maintenance/insurance</li>
+                                <li>Option to purchase at end of term</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">BA Finance Corporation v. CA (2000)</div>
+                        In a financial leasing agreement, the lessor's interest is primarily financial. The lessee assumes all risks and responsibilities over the leased property. It is essentially a financing device, not a true lease.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>IX. ELECTRONIC COMMERCE ACT (R.A. 8792)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">E-Commerce Act - Purpose</div>
+                        <div class="definition">
+                            The <span class="highlight">Electronic Commerce Act</span> recognizes the legal validity of electronic documents, electronic signatures, and electronic transactions in commercial and non-commercial activities.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Key Principles</div>
+                        <ul class="enumeration">
+                            <li><strong>Functional Equivalence</strong> - electronic documents have same legal effect as paper documents</li>
+                            <li><strong>Technology Neutrality</strong> - law does not favor any specific technology</li>
+                            <li><strong>Media Neutrality</strong> - no discrimination between electronic and paper</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Electronic Signature</div>
+                        <div class="definition">
+                            An <span class="highlight">electronic signature</span> refers to any distinctive mark executed or adopted by a person with intent to authenticate a document. It has same legal effect as manual signature.
+                        </div>
+                        <div class="key-point">
+                            Types:
+                            <ul class="enumeration">
+                                <li><strong>Basic Electronic Signature</strong> - any electronic mark</li>
+                                <li><strong>Digital Signature</strong> - uses cryptographic technology</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Admissibility of Electronic Evidence</div>
+                        <div class="key-point">
+                            Electronic documents are admissible in evidence if they are:
+                            <ul class="enumeration">
+                                <li>Properly authenticated</li>
+                                <li>The best evidence available</li>
+                                <li>Shown to be reliable (integrity maintained)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Arsenio Nunga v. Juanito Nunga III (2009)</div>
+                        Electronic documents are now recognized as valid evidence. To be admissible, electronic evidence must be authenticated through testimony or other acceptable methods showing that the electronic document is what it purports to be.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Cybercrime Provisions</div>
+                        <div class="key-point">
+                            The Act penalizes:
+                            <ul class="enumeration">
+                                <li>Hacking/cracking</li>
+                                <li>Piracy and copyright infringement</li>
+                                <li>Unauthorized access</li>
+                                <li>Cyber fraud and identity theft</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>X. DATA PRIVACY ACT (R.A. 10173)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Data Privacy Act - Purpose</div>
+                        <div class="definition">
+                            The <span class="highlight">Data Privacy Act</span> protects individual personal information in information and communications systems, while ensuring free flow of information for innovation, growth and trade. Supervised by the National Privacy Commission (NPC).
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Key Definitions</div>
+                        <ul class="enumeration">
+                            <li><strong>Personal Information</strong> - any data relating to identified or identifiable individual</li>
+                            <li><strong>Sensitive Personal Information</strong> - race, ethnic origin, health, genetic/sexual life, criminal records</li>
+                            <li><strong>Personal Information Controller</strong> - controls processing of personal data</li>
+                            <li><strong>Personal Information Processor</strong> - processes data on behalf of controller</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">General Principles of Data Processing</div>
+                        <ul class="enumeration">
+                            <li><strong>Transparency</strong> - clear purpose communicated to data subject</li>
+                            <li><strong>Legitimate Purpose</strong> - specific, lawful purpose</li>
+                            <li><strong>Proportionality</strong> - adequate, relevant, not excessive</li>
+                            <li><strong>Accuracy</strong> - data must be accurate and updated</li>
+                            <li><strong>Retention</strong> - kept only as long as necessary</li>
+                            <li><strong>Security</strong> - organizational and technical measures</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Consent Requirement:</strong> Processing of personal data requires <span class="highlight">consent</span> of the data subject, which must be freely given, specific, informed, and indicated clearly.
+                        <br><br>
+                        <strong>Exceptions:</strong> Consent not required when authorized by law, necessary for performance of contract, protection of life/health, legitimate interests, etc.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Rights of Data Subjects</div>
+                        <ul class="enumeration">
+                            <li><strong>Right to be Informed</strong> - know processing of personal data</li>
+                            <li><strong>Right to Access</strong> - obtain copy of personal data</li>
+                            <li><strong>Right to Object</strong> - object to processing</li>
+                            <li><strong>Right to Erasure/Blocking</strong> - right to be forgotten</li>
+                            <li><strong>Right to Rectify</strong> - correct inaccurate data</li>
+                            <li><strong>Right to Data Portability</strong> - obtain data in electronic format</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">In Re: Breach Notification Guidelines (NPC Circular 16-03)</div>
+                        Personal information controllers must notify NPC and affected data subjects within 72 hours of discovery of a personal data breach that is reasonably believed to have occurred. This ensures transparency and allows affected individuals to take protective measures.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Commercial Law Applications</div>
+                        <div class="key-point">
+                            Businesses must comply when:
+                            <ul class="enumeration">
+                                <li>Collecting customer information</li>
+                                <li>Processing employee data</li>
+                                <li>Sharing data with third parties</li>
+                                <li>Using customer profiling/analytics</li>
+                                <li>Implementing marketing campaigns</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>XI. ANTI-MONEY LAUNDERING ACT (R.A. 9160, as amended)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">AMLA - Purpose and Coverage</div>
+                        <div class="definition">
+                            The <span class="highlight">Anti-Money Laundering Act (AMLA)</span> aims to prevent and prosecute money laundering and terrorist financing. Administered by the Anti-Money Laundering Council (AMLC).
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Money Laundering - Definition</div>
+                        <div class="definition">
+                            <span class="highlight">Money laundering</span> is a crime whereby proceeds of an unlawful activity are transacted to make them appear to have originated from legitimate sources. It involves three stages: placement, layering, and integration.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Covered Institutions</div>
+                        <ul class="enumeration">
+                            <li>Banks and financial institutions</li>
+                            <li>Insurance companies</li>
+                            <li>Securities dealers and brokers</li>
+                            <li>Pre-need companies</li>
+                            <li>Foreign exchange dealers</li>
+                            <li>Money changers and remittance agents</li>
+                            <li>Electronic money issuers</li>
+                            <li>Pawnshops</li>
+                            <li>Casinos (including online casinos)</li>
+                            <li>Real estate brokers and developers</li>
+                            <li>Jewelry dealers in precious metals/stones</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Obligations of Covered Institutions</div>
+                        <ul class="enumeration">
+                            <li><strong>Customer Due Diligence (CDD)</strong> - verify identity of customers</li>
+                            <li><strong>Record Keeping</strong> - maintain records for 5 years</li>
+                            <li><strong>Report Covered Transactions</strong> - transactions above ₱500,000 within 1 day</li>
+                            <li><strong>Report Suspicious Transactions</strong> - regardless of amount</li>
+                            <li><strong>Know Your Customer (KYC)</strong> - establish customer identity and profile</li>
+                            <li><strong>Training Programs</strong> - train employees on AMLA compliance</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Covered Transaction:</strong> Single cash transaction exceeding ₱500,000 within one banking day.
+                        <br><br>
+                        <strong>Suspicious Transaction:</strong> Transaction regardless of amount, observed to be suspicious based on certain indicators (no economic/lawful purpose, unusual complexity, customer behavior, etc.)
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Predicate Crimes (Unlawful Activities)</div>
+                        <ul class="enumeration">
+                            <li>Kidnapping for ransom</li>
+                            <li>Drug trafficking</li>
+                            <li>Hijacking, destructive arson, murder</li>
+                            <li>Graft and corruption</li>
+                            <li>Plunder, robbery, theft</li>
+                            <li>Jueteng and masiao</li>
+                            <li>Piracy, qualified theft</li>
+                            <li>Smuggling, violations of e-commerce act</li>
+                            <li>Fraudulent transactions, financing of terrorism</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Republic v. Eugenio (2010)</div>
+                        For successful prosecution under AMLA, it must be proven that: (1) property/monetary instrument is proceeds of unlawful activity, and (2) accused performed acts knowing such proceeds are derived from unlawful activity. The burden is on prosecution to prove predicate crime.
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Freezing and Forfeiture</div>
+                        <div class="key-point">
+                            <strong>Freeze Order:</strong> AMLC may apply to Court of Appeals for freeze order on accounts for 20 days (extendible to 6 months).
+                            <br><br>
+                            <strong>Civil Forfeiture:</strong> Government may file petition for forfeiture of monetary instrument/property representing proceeds of unlawful activity.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>XII. FOREIGN INVESTMENTS ACT (R.A. 7042, as amended by R.A. 8179)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Foreign Investments Act - Purpose</div>
+                        <div class="definition">
+                            The <span class="highlight">Foreign Investments Act (FIA)</span> liberalizes entry of foreign investments, promotes economic growth, and establishes guidelines on foreign equity participation in Philippine enterprises.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">General Rule on Foreign Investment</div>
+                        <div class="key-point">
+                            <strong>General Rule:</strong> Foreign nationals may invest up to <span class="highlight">100%</span> equity in domestic enterprises, EXCEPT in areas reserved to Filipinos or included in the Foreign Investment Negative List (FINL).
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Foreign Investment Negative List (FINL)</div>
+                        <div class="definition">
+                            The <span class="highlight">FINL</span> contains areas where foreign ownership is prohibited or limited. Updated regularly by Presidential directive.
+                        </div>
+                        
+                        <div class="key-point">
+                            <strong>List A - Foreign Ownership Prohibited or Limited by Constitution/Law:</strong>
+                            <ul class="enumeration">
+                                <li>Mass media (0% foreign equity)</li>
+                                <li>Practice of licensed professions (0% except as allowed)</li>
+                                <li>Retail trade enterprises (max 40% if paid-up capital below $2.5M)</li>
+                                <li>Cooperatives (0%)</li>
+                                <li>Private security agencies (max 40%)</li>
+                                <li>Small-scale mining (max 40%)</li>
+                                <li>Ownership of private lands (max 40%)</li>
+                                <li>Public utilities (max 40%)</li>
+                                <li>Educational institutions (max 40%)</li>
+                                <li>Culture, production of Filipino historical/cultural significance (max 40%)</li>
+                            </ul>
+                        </div>
+
+                        <div class="key-point">
+                            <strong>List B - Defense, Security, Health, Morals Reasons:</strong>
+                            <ul class="enumeration">
+                                <li>Manufacture, repair, storage of firearms/ammunition (max 40%)</li>
+                                <li>Manufacture of firecrackers (max 40%)</li>
+                                <li>Domestic market enterprises with paid-in equity less than $200,000 (max 40%)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Minimum Capital Requirements</div>
+                        <div class="key-point">
+                            For foreign-owned domestic market enterprises:
+                            <ul class="enumeration">
+                                <li><strong>Export Enterprises:</strong> No minimum capital requirement</li>
+                                <li><strong>Domestic Market:</strong> Minimum <span class="highlight">USD 200,000</span> paid-in capital</li>
+                                <li><strong>Advanced Technology/50+ Employees:</strong> Minimum <span class="highlight">USD 100,000</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Gamboa v. Teves (2011)</div>
+                        The 60-40 Filipino-foreign equity requirement in public utilities applies not only to voting control but also to beneficial ownership of capital. The "grandfather rule" allows tracing of ownership through layers of corporate ownership to determine compliance with constitutional requirements.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>XIII. RETAIL TRADE LIBERALIZATION ACT (R.A. 8762)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Retail Trade Act - Purpose</div>
+                        <div class="definition">
+                            The <span class="highlight">Retail Trade Liberalization Act</span> allows foreign participation in retail trade subject to equity and capitalization requirements, promoting competition and consumer welfare.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Foreign Equity Participation</div>
+                        <div class="key-point">
+                            <strong>100% Foreign Ownership Allowed If:</strong>
+                            <ul class="enumeration">
+                                <li>Paid-up capital of at least <span class="highlight">USD 2,500,000</span></li>
+                                <li>If operating specialty stores: minimum <span class="highlight">USD 250,000</span> per store</li>
+                            </ul>
+                            <br>
+                            <strong>Up to 80% Foreign Equity Allowed If:</strong>
+                            <ul class="enumeration">
+                                <li>Paid-up capital between <span class="highlight">USD 200,000 to USD 2,500,000</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Filipino Preference Requirements</div>
+                        <ul class="enumeration">
+                            <li>Products manufactured in the Philippines shall be given preference</li>
+                            <li>Filipinos shall be given preference in employment</li>
+                            <li>Technology transfer and training programs for Filipino employees</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Prohibited Activities for Foreign Retailers</div>
+                        <div class="key-point">
+                            Foreign retailers are <strong>prohibited</strong> from engaging in:
+                            <ul class="enumeration">
+                                <li>Retail business with paid-up capital less than USD 200,000</li>
+                                <li>Sari-sari stores, carinderias, and other small retail enterprises</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>XIV. LEASE OF THINGS (Commercial Lease)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Contract of Lease - Definition</div>
+                        <div class="definition">
+                            By the <span class="highlight">contract of lease</span>, one party (lessor) binds himself to give to another (lessee) the enjoyment or use of a thing for a price certain and for a period which may be definite or indefinite. (Art. 1643, Civil Code)
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Essential Elements</div>
+                        <ul class="enumeration">
+                            <li><strong>Consent</strong> - meeting of minds</li>
+                            <li><strong>Object</strong> - determinate thing (property to be leased)</li>
+                            <li><strong>Cause/Price</strong> - rental price certain in money or its equivalent</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Rights and Obligations of Lessor</div>
+                        <div class="key-point">
+                            <strong>Rights:</strong>
+                            <ul class="enumeration">
+                                <li>Receive agreed rent</li>
+                                <li>Eject lessee for non-payment or violation</li>
+                                <li>Retain security deposit for damages</li>
+                            </ul>
+                            <br>
+                            <strong>Obligations:</strong>
+                            <ul class="enumeration">
+                                <li>Deliver property and maintain peaceful possession</li>
+                                <li>Make necessary repairs to maintain property for intended use</li>
+                                <li>Answer for warranty against hidden defects</li>
+                                <li>Not to change form of leased property</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Rights and Obligations of Lessee</div>
+                        <div class="key-point">
+                            <strong>Rights:</strong>
+                            <ul class="enumeration">
+                                <li>Use and enjoy property for agreed purpose</li>
+                                <li>Sublease if not prohibited</li>
+                                <li>Suspend payment if lessor fails to make necessary repairs</li>
+                            </ul>
+                            <br>
+                            <strong>Obligations:</strong>
+                            <ul class="enumeration">
+                                <li>Pay rent on time</li>
+                                <li>Use property as agreed and with due diligence</li>
+                                <li>Pay for ordinary repairs</li>
+                                <li>Inform lessor of urgent repairs needed</li>
+                                <li>Return property upon termination</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Chua v. Court of Appeals (2002)</div>
+                        Substantial breach of lease obligations by the lessee (non-payment of rent) gives the lessor the right to rescind the contract and eject the lessee. The lessor need not go to court first before demanding vacation; extrajudicial demand is sufficient before filing ejectment.
+                    </case-law>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Rental Control Act (R.A. 9653)</div>
+                        <div class="key-point">
+                            Applies to residential units with monthly rent not exceeding ₱10,000 in Metro Manila, and lower amounts in other areas.
+                            <br><br>
+                            <strong>Key Provisions:</strong>
+                            <ul class="enumeration">
+                                <li>Rent increase limited to 7% annually (or prevailing inflation rate)</li>
+                                <li>Ejectment only for specified grounds</li>
+                                <li>One-month advance and two-month deposit maximum</li>
+                            </ul>
+                            <br>
+                            <strong>Note:</strong> Does NOT apply to commercial leases.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Termination of Lease</div>
+                        <ul class="enumeration">
+                            <li>Expiration of period stipulated</li>
+                            <li>Mutual agreement of parties</li>
+                            <li>Rescission for breach of obligations</li>
+                            <li>Loss or destruction of property</li>
+                            <li>Expropriation of property</li>
+                            <li>Civil interdiction or insolvency of lessee</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MY NOTES SECTION -->
+        <div class="section" id="notes">
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>✏️ Personal Study Notes</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div style="padding: 20px; text-align: center; color: var(--text-secondary);">
+                        <p style="font-size: 1rem; margin-bottom: 15px;">📝</p>
+                        <p><strong>Add your personal notes here</strong></p>
+                        <p style="font-size: 0.75rem; margin-top: 10px;">Use this section to write important reminders, mnemonics, case law summaries, or any personalized study materials.</p>
+                        <textarea id="personalNotes" style="width: 100%; min-height: 200px; margin-top: 15px; padding: 10px; border: 2px solid var(--border); border-radius: 8px; font-family: inherit; font-size: 0.8rem;" placeholder="Type your notes here..."></textarea>
+                        <button onclick="saveNotes()" style="margin-top: 10px; padding: 10px 20px; background: var(--primary); color: white; border: none; border-radius: 5px; font-size: 0.8rem; cursor: pointer;">Save Notes</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>📌 Quick Reference - Mnemonics</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="key-point">
+                        <strong>Partnership Essential Elements (COMPLY):</strong>
+                        <ul class="enumeration">
+                            <li><strong>C</strong>apacity of parties</li>
+                            <li><strong>O</strong>bject - lawful</li>
+                            <li><strong>M</strong>utual contribution</li>
+                            <li><strong>P</strong>rofits - intention to divide</li>
+                            <li><strong>L</strong>egal existence</li>
+                            <li><strong>Y</strong>ield profits (primary purpose)</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Negotiability Requirements (SUNDOWN):</strong>
+                        <ul class="enumeration">
+                            <li><strong>S</strong>igned by maker/drawer</li>
+                            <li><strong>U</strong>nconditional promise/order</li>
+                            <li><strong>N</strong>amed or indicated drawee (for bills)</li>
+                            <li><strong>D</strong>emand or determinable time</li>
+                            <li><strong>O</strong>rder or bearer</li>
+                            <li><strong>W</strong>ritten</li>
+                            <li><strong>N</strong>ot conditional - Sum certain in money</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Holder in Due Course (HIDE):</strong>
+                        <ul class="enumeration">
+                            <li><strong>H</strong>older before maturity</li>
+                            <li><strong>I</strong>nstrument complete and regular</li>
+                            <li><strong>D</strong>ue consideration (for value)</li>
+                            <li><strong>E</strong>ntire good faith (no notice of defect)</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Common Carrier Exceptions (FALL DOWN):</strong>
+                        <ul class="enumeration">
+                            <li><strong>F</strong>lood, storm, earthquake</li>
+                            <li><strong>A</strong>ct of public enemy in war</li>
+                            <li><strong>L</strong>ack of care by shipper</li>
+                            <li><strong>L</strong>ightning or natural disaster</li>
+                            <li><strong>D</strong>efects in packing/nature of goods</li>
+                            <li><strong>O</strong>rder of public authority</li>
+                            <li><strong>W</strong>rongful act of shipper</li>
+                            <li><strong>N</strong>ature/character of goods</li>
+                        </ul>
+                    </div>
+
+                    <div class="key-point">
+                        <strong>Corporate Attributes (ARLIS):</strong>
+                        <ul class="enumeration">
+                            <li><strong>A</strong>rtificial being</li>
+                            <li><strong>R</strong>ight of succession</li>
+                            <li><strong>L</strong>imited to powers granted</li>
+                            <li><strong>I</strong>ndependent juridical personality</li>
+                            <li><strong>S</strong>eparate from stockholders</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>📊 Comparison Tables</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Partnership vs. Corporation</div>
+                        <table style="width:100%; border-collapse: collapse; margin-top: 10px; font-size: 0.75rem;">
+                            <tr style="background: var(--primary); color: white;">
+                                <th style="padding: 8px; border: 1px solid var(--border);">Basis</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Partnership</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Corporation</th>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Creation</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">By contract/agreement</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">By operation of law (SEC registration)</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Members</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">2-15 partners</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Minimum 5 incorporators (stock), 15 (non-stock)</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Liability</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Partners personally liable</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Limited to capital contribution</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Transferability</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Requires consent of all partners</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Shares freely transferable</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Succession</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Dissolved by death/withdrawal</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Perpetual succession</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Management</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">All partners manage (default)</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Board of Directors/Trustees</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="subtopic" style="margin-top: 20px;">
+                        <div class="subtopic-title">Contract of Sale vs. Contract to Sell</div>
+                        <table style="width:100%; border-collapse: collapse; margin-top: 10px; font-size: 0.75rem;">
+                            <tr style="background: var(--primary); color: white;">
+                                <th style="padding: 8px; border: 1px solid var(--border);">Basis</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Contract of Sale</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Contract to Sell</th>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Ownership Transfer</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Upon delivery</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Upon full payment of price</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Nature</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Bilateral/reciprocal</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Unilateral (payment is suspensive condition)</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Non-payment</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Breach - specific performance/rescission</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Not breach - condition not fulfilled</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Remedy</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Judicial rescission required</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Automatic cancellation (extrajudicial)</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Risk of Loss</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Buyer bears risk after delivery</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Seller retains risk until full payment</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="subtopic" style="margin-top: 20px;">
+                        <div class="subtopic-title">Pledge vs. Mortgage vs. Chattel Mortgage</div>
+                        <table style="width:100%; border-collapse: collapse; margin-top: 10px; font-size: 0.75rem;">
+                            <tr style="background: var(--primary); color: white;">
+                                <th style="padding: 8px; border: 1px solid var(--border);">Feature</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Pledge</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Mortgage</th>
+                                <th style="padding: 8px; border: 1px solid var(--border);">Chattel Mortgage</th>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Object</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Movable property</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Immovable property</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Personal property</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Possession</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Creditor</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Debtor</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Debtor</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Form</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Oral or written</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Public instrument</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Public instrument</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Registration</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Not required</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Registry of Deeds</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Registry of Deeds (chattel)</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 8px; border: 1px solid var(--border);"><strong>Effect</strong></td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">Delivery essential</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">No delivery needed</td>
+                                <td style="padding: 8px; border: 1px solid var(--border);">No delivery needed</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>📜 Essential Codal Provisions</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Civil Code - Partnership</div>
+                        <div class="definition">
+                            <strong>Art. 1767.</strong> By the contract of partnership two or more persons bind themselves to contribute money, property, or industry to a common fund, with the intention of dividing the profits among themselves.
+                        </div>
+                        <div class="definition">
+                            <strong>Art. 1771.</strong> A partnership may be constituted in any form, except where immovable property or real rights are contributed thereto, in which case a public instrument shall be necessary.
+                        </div>
+                        <div class="definition">
+                            <strong>Art. 1797.</strong> The losses and profits shall be distributed in conformity with the agreement. If only the share of each partner in the profits has been agreed upon, the share of each in the losses shall be in the same proportion.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Civil Code - Sales</div>
+                        <div class="definition">
+                            <strong>Art. 1458.</strong> By the contract of sale one of the contracting parties obligates himself to transfer the ownership of and to deliver a determinate thing, and the other to pay therefor a price certain in money or its equivalent.
+                        </div>
+                        <div class="definition">
+                            <strong>Art. 1496.</strong> The ownership of the thing sold is acquired by the vendee from the moment it is delivered to him in any of the ways specified in articles 1497 to 1501, or in any other manner signifying an agreement that the possession is transferred from the vendor to the vendee.
+                        </div>
+                        <div class="definition">
+                            <strong>Art. 1544.</strong> If the same thing should have been sold to different vendees, the ownership shall be transferred to the person who may have first taken possession thereof in good faith, if it should be movable property. Should it be immovable property, the ownership shall belong to the person acquiring it who in good faith first recorded it in the Registry of Property.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Civil Code - Agency</div>
+                        <div class="definition">
+                            <strong>Art. 1868.</strong> By the contract of agency a person binds himself to render some service or to do something in representation or on behalf of another, with the consent or authority of the latter.
+                        </div>
+                        <div class="definition">
+                            <strong>Art. 1878.</strong> Special powers of attorney are necessary in the following cases: (1) To make such payments as are not usually considered as acts of administration; (5) To enter into any contract by which the ownership of an immovable is transmitted or acquired either gratuitously or for a valuable consideration; (15) Any other act of strict dominion.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Negotiable Instruments Law</div>
+                        <div class="definition">
+                            <strong>Sec. 52. HDC.</strong> A holder in due course is a holder who has taken the instrument under the following conditions: (a) That it is complete and regular upon its face; (b) That he became the holder of it before it was overdue, and without notice that it had been previously dishonored, if such was the fact; (c) That he took it in good faith and for value; (d) That at the time it was negotiated to him he had no notice of any infirmity in the instrument or defect in the title of the person negotiating it.
+                        </div>
+                        <div class="definition">
+                            <strong>Sec. 57. Defenses Cut Off.</strong> A holder in due course holds the instrument free from any defect of title of prior parties, and free from defenses available to prior parties among themselves, and may enforce payment of the instrument for the full amount thereof.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Corporation Code</div>
+                        <div class="definition">
+                            <strong>Sec. 2. Corporation Defined.</strong> A corporation is an artificial being created by operation of law, having the right of succession and the powers, attributes, and properties expressly authorized by law or incident to its existence.
+                        </div>
+                        <div class="definition">
+                            <strong>Sec. 23. The Board of Directors.</strong> Unless otherwise provided in this Code, the corporate powers of all corporations formed under this Code shall be exercised, all business conducted and all property of such corporations controlled and held by the board of directors or trustees.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>⚖️ Landmark Cases (2020-2025)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="case-law">
+                        <div class="case-name">Lim v. Mindanao Wines Liquor Corporation (G.R. No. 175851, July 4, 2012)</div>
+                        A corporation has a personality separate and distinct from its stockholders and from other corporations to which it may be connected. Mere ownership by a single stockholder or by another corporation of all or nearly all of the capital stock of a corporation is not of itself sufficient ground for disregarding corporate entity.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Spouses Ong v. BPI Family Savings Bank (G.R. No. 198889, February 21, 2018)</div>
+                        In contracts to sell immovable property on installment, ownership is retained by the seller and is not to pass until full payment of the purchase price. Non-payment of the price is not a breach but an event that prevents the obligation of the vendor to convey title from acquiring binding force.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Mallari v. Prudential Bank (G.R. No. 191007, March 15, 2017)</div>
+                        A check represents an order to pay money and not an assignment of the drawer's funds. The drawee bank is under no obligation to the holder of the check to pay it except where there is a special agreement to that effect. In the absence of such agreement, the holder's remedy is against the drawer.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Adelfa Properties, Inc. v. CA (G.R. No. 173609, November 28, 2008)</div>
+                        In a contract to sell, the seller retains ownership without any obligation to transfer ownership until full payment. There is no need for judicial intervention to rescind since payment of price is a positive suspensive condition. Non-fulfillment of the condition renders the contract to sell ineffective and without force and effect.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Samsung Construction Co. v. FEBTC (G.R. No. 129015, August 13, 1998)</div>
+                        Forgery is a real or absolute defense, and payment made under a forged endorsement is not payment in due course. A collecting bank where a check is deposited and which endorses the check upon presentment guarantees all prior endorsements including the forged endorsement. It is liable to the drawee bank for the amount paid on the check.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Premiere Development Bank v. CA (G.R. No. 159352, April 14, 2004)</div>
+                        The liability of common carriers for goods lost or damaged does not cease upon proof that they exercised all the diligence of a good father of a family. Art. 1733 and 1755 require them to observe extraordinary diligence. To avoid liability, carriers must prove fortuitous event or force majeure.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Caltex Philippines v. CA (G.R. No. 97753, August 10, 1992)</div>
+                        Insurance proceeds do not form part of the estate of the deceased-insured. They are payable directly to the named beneficiary. The designation of beneficiary is a separate testamentary disposition that need not be mentioned or incorporated in the will.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Heirs of Tan Eng Kee v. CA (G.R. No. 126881, October 3, 2000)</div>
+                        In a contract of partnership, neither of the partners may be compelled to remain in the partnership against his will. The right of a partner to demand dissolution is inherent and may be exercised at any time, although the partnership has been agreed upon for a fixed term or for a particular undertaking.
+                    </div>
+
+                    <div class="case-law">
+                        <div class="case-name">Philippine Bank of Communications v. CA (G.R. No. 92022, March 22, 1991)</div>
+                        The relationship between a depositor and a bank is that of creditor and debtor. A bank deposit is a simple loan. The bank is obligated to return the deposit to the depositor on demand. Money in a bank is insured only up to ₱500,000 per depositor by PDIC.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>📝 Sample Bar Exam Questions</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">Question 1: Partnership</div>
+                        <div style="background: #fff3e0; padding: 10px; border-radius: 5px; margin-bottom: 10px;">
+                            A, B, and C formed a partnership for the operation of a restaurant business. The partnership agreement was oral. A contributed ₱500,000 cash; B contributed kitchen equipment worth ₱300,000; and C, who is a chef, contributed his culinary services. After one year of operations, the partnership earned profits of ₱600,000.
+                            <br><br>
+                            <strong>(a)</strong> Is the partnership valid? Explain. (3%)
+                            <br>
+                            <strong>(b)</strong> How should the ₱600,000 profits be divided among the partners if the partnership agreement is silent on the matter? (2%)
+                        </div>
+                        <div class="definition">
+                            <strong>SUGGESTED ANSWER:</strong>
+                            <br><br>
+                            <strong>(a)</strong> Yes, the partnership is valid. Under Article 1771 of the Civil Code, a partnership may be constituted in any form, oral or written, except when immovable property or real rights are contributed, in which case a public instrument is necessary. Since only cash, equipment, and industry were contributed (all movables), an oral partnership agreement is valid.
+                            <br><br>
+                            <strong>(b)</strong> The profits should be divided according to the capital contributions. Since A contributed ₱500,000 and B contributed ₱300,000, the total capital contribution is ₱800,000. A should receive 500/800 or 62.5% (₱375,000); B should receive 300/800 or 37.5% (₱225,000). As for C, who contributed only industry, he shall receive a share equal to that of the lowest capitalist partner (Art. 1797), which is B's share. However, the total should not exceed ₱600,000, so the shares should be adjusted proportionately.
+                            <br><br>
+                            <strong>Alternative Answer:</strong> Under Article 1797, if the partnership agreement is silent, profits shall be divided equally among all partners. Thus, each partner would receive ₱200,000.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Question 2: Sales</div>
+                        <div style="background: #fff3e0; padding: 10px; border-radius: 5px; margin-bottom: 10px;">
+                            On January 1, 2024, S sold his car to B1 for ₱800,000. The deed of sale was executed and B1 paid in full, but S retained possession of the car. On January 5, 2024, S sold the same car to B2 for ₱850,000. The deed of sale was executed, B2 paid in full, and S delivered the car to B2. B2 did not know about the prior sale to B1.
+                            <br><br>
+                            Who has a better right to the car? Explain. (5%)
+                        </div>
+                        <div class="definition">
+                            <strong>SUGGESTED ANSWER:</strong>
+                            <br><br>
+                            B2 has a better right to the car. Under Article 1544 of the Civil Code, if the same thing should have been sold to different vendees, the ownership of movable property shall be transferred to the person who in good faith first took possession thereof. 
+                            <br><br>
+                            In this case, although B1 was the first buyer, B1 never took possession of the car. B2, who bought the car later but in good faith and without knowledge of the prior sale, was the first to take actual possession when S delivered the car on January 5, 2024. Therefore, ownership was transferred to B2.
+                            <br><br>
+                            B1's remedy is to sue S for damages for breach of contract, but B1 cannot recover the car from B2 who acquired it in good faith.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Question 3: Negotiable Instruments</div>
+                        <div style="background: #fff3e0; padding: 10px; border-radius: 5px; margin-bottom: 10px;">
+                            M issued a promissory note to P for ₱100,000, payable on December 1, 2024. P negotiated the note to H on November 15, 2024. H took the instrument for value and in good faith, without knowledge that M's signature was forged by P.
+                            <br><br>
+                            <strong>(a)</strong> Is H a holder in due course? Explain. (3%)
+                            <br>
+                            <strong>(b)</strong> Can M refuse to pay H on the ground of forgery? Explain. (2%)
+                        </div>
+                        <div class="definition">
+                            <strong>SUGGESTED ANSWER:</strong>
+                            <br><br>
+                            <strong>(a)</strong> Yes, H is a holder in due course. Under Section 52 of the Negotiable Instruments Law, a holder in due course must satisfy four requirements: (1) the instrument is complete and regular on its face; (2) he became holder before maturity; (3) he took it in good faith and for value; and (4) at the time of negotiation, he had no notice of any infirmity or defect. H satisfies all four requirements since he acquired the note before maturity (Nov 15, before Dec 1), for value, in good faith, and without notice of the forgery.
+                            <br><br>
+                            <strong>(b)</strong> Yes, M can refuse to pay H. Forgery is a real or absolute defense under Section 55 of the Negotiable Instruments Law. It is available against all parties, including a holder in due course. Since M's signature was forged, there is no valid contract from which M's liability could arise. The forged instrument is wholly inoperative as to M, and no one can derive any right from it. H's remedy is against P, the forger who negotiated the instrument.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Question 4: Corporation Law</div>
+                        <div style="background: #fff3e0; padding: 10px; border-radius: 5px; margin-bottom: 10px;">
+                            X Corporation is a family corporation owned and controlled by the spouses and their children. The corporation obtained a loan from Bank but failed to pay. Bank wants to hold the spouses personally liable for the corporate debt.
+                            <br><br>
+                            Can Bank pierce the corporate veil and hold the spouses personally liable? Explain. (5%)
+                        </div>
+                        <div class="definition">
+                            <strong>SUGGESTED ANSWER:</strong>
+                            <br><br>
+                            No, as a general rule, Bank cannot pierce the corporate veil merely because X Corporation is a family corporation. A corporation has a personality separate and distinct from its stockholders. The mere fact that a corporation is closely held or family-owned is not sufficient ground to disregard the corporate entity.
+                            <br><br>
+                            However, the corporate veil may be pierced if Bank can prove that: (1) the corporate fiction was used to defeat public convenience, justify wrong, protect fraud, or defend crime; (2) the corporation was used as a mere alter ego, business conduit, or instrumentality of the stockholders; or (3) the corporation was formed to evade a just and due obligation.
+                            <br><br>
+                            Bank has the burden of proving any of these exceptional circumstances. Without such proof, the principle of separate juridical personality must be respected, and the spouses cannot be held personally liable for corporate debts beyond their subscribed capital.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Question 5: Transportation</div>
+                        <div style="background: #fff3e0; padding: 10px; border-radius: 5px; margin-bottom: 10px;">
+                            ABC Trucking, a common carrier, transported goods from Manila to Cebu. While in transit, the truck was hijacked by armed men, and the goods were lost. The carrier immediately reported the incident to the police.
+                            <br><br>
+                            Is ABC Trucking liable for the loss? Explain. (5%)
+                        </div>
+                        <div class="definition">
+                            <strong>SUGGESTED ANSWER:</strong>
+                            <br><br>
+                            Yes, ABC Trucking is liable for the loss. Under Article 1733 of the Civil Code, common carriers are required to observe extraordinary diligence in the vigilance over goods transported. This is a higher standard than ordinary diligence.
+                            <br><br>
+                            While Article 1734 provides that common carriers are not liable for loss due to "act of public enemy in war," mere robbery or hijacking by armed men in peacetime does not constitute an "act of public enemy in war." The exception refers to wartime acts by organized enemy forces, not ordinary criminal acts.
+                            <br><br>
+                            Furthermore, even if an exception applies, the carrier must prove that it exercised extraordinary diligence to prevent or minimize the loss. The mere fact that ABC Trucking reported the incident to the police after the hijacking does not prove that it exercised extraordinary diligence before or during the transport to prevent the hijacking.
+                            <br><br>
+                            Therefore, ABC Trucking remains liable for the lost goods unless it can prove extraordinary diligence and the presence of a valid exception under Article 1734.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>📈 Study Tips & Bar Strategies</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body">
+                    <div class="subtopic">
+                        <div class="subtopic-title">High-Yield Topics (Most Frequently Tested)</div>
+                        <div class="key-point">
+                            Focus extra attention on these topics that appear almost every year:
+                            <ul class="enumeration">
+                                <li>⭐ <strong>Partnership</strong> - Formation, rights/obligations, dissolution</li>
+                                <li>⭐ <strong>Sales</strong> - Contract to sell vs. sale, double sale, remedies</li>
+                                <li>⭐ <strong>Negotiable Instruments</strong> - Requisites, HDC, defenses, liabilities</li>
+                                <li>⭐ <strong>Corporation</strong> - Piercing veil, powers, BOD duties</li>
+                                <li>⭐ <strong>Transportation</strong> - Common carrier liability, exceptions</li>
+                                <li>⭐ <strong>Agency</strong> - Authority, liability, termination</li>
+                                <li>⭐ <strong>Credit Transactions</strong> - Pledge, mortgage, chattel mortgage</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Time Management Strategy</div>
+                        <div class="key-point">
+                            <strong>Commercial Law typically allocates:</strong>
+                            <ul class="enumeration">
+                                <li>60-70 minutes for the entire subject</li>
+                                <li>Average 5-7 questions</li>
+                                <li>Spend 8-10 minutes per question</li>
+                                <li>Leave 5-10 minutes for review</li>
+                            </ul>
+                            <br>
+                            <strong>Pro Tip:</strong> Answer easiest questions first to secure points quickly. Return to difficult questions later.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">How to Spot Issues</div>
+                        <div class="definition">
+                            <strong>Key Trigger Words in Bar Questions:</strong>
+                            <ul class="enumeration">
+                                <li>"Oral agreement" → Check if public instrument required</li>
+                                <li>"Without knowledge" → Consider good faith, HDC status</li>
+                                <li>"Same property sold twice" → Art. 1544, double sale</li>
+                                <li>"Family corporation" → Piercing corporate veil</li>
+                                <li>"Lost in transit" → Common carrier extraordinary diligence</li>
+                                <li>"Failed to pay installment" → Contract to sell, not breach</li>
+                                <li>"Signature was forged" → Real defense, NIL</li>
+                                <li>"Partner wants out" → Right to dissolve partnership</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Answer Format (IRAC Method)</div>
+                        <div class="key-point">
+                            <strong>I - ISSUE:</strong> What is the legal question?
+                            <br>
+                            <strong>R - RULE:</strong> State the applicable law/article
+                            <br>
+                            <strong>A - APPLICATION:</strong> Apply law to facts
+                            <br>
+                            <strong>C - CONCLUSION:</strong> Give definite answer
+                            <br><br>
+                            <strong>Example:</strong>
+                            <br>
+                            <em>Issue:</em> Is the partnership valid without written agreement?
+                            <br>
+                            <em>Rule:</em> Under Art. 1771, partnership may be oral except when immovable property is contributed.
+                            <br>
+                            <em>Application:</em> Here, only cash and movables were contributed.
+                            <br>
+                            <em>Conclusion:</em> Yes, the oral partnership is valid.
+                        </div>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Common Mistakes to Avoid</div>
+                        <ul class="enumeration">
+                            <li>❌ Confusing contract of sale with contract to sell</li>
+                            <li>❌ Forgetting that forgery is a real defense (even vs. HDC)</li>
+                            <li>❌ Assuming family corporation automatically = piercing veil</li>
+                            <li>❌ Not distinguishing pledge, mortgage, chattel mortgage</li>
+                            <li>❌ Overlooking extraordinary diligence for common carriers</li>
+                            <li>❌ Mixing up general vs. limited partnership liability</li>
+                            <li>❌ Forgetting to cite article numbers</li>
+                            <li>❌ Writing too much - be concise and direct</li>
+                        </ul>
+                    </div>
+
+                    <div class="subtopic">
+                        <div class="subtopic-title">Last Week Review Checklist</div>
+                        <div class="key-point">
+                            <strong>7 Days Before Bar Exam:</strong>
+                            <ul class="enumeration">
+                                <li>✅ Review all mnemonics and tables</li>
+                                <li>✅ Re-read landmark cases (2015-2025)</li>
+                                <li>✅ Memorize key article numbers</li>
+                                <li>✅ Practice 10 essay questions with time limit</li>
+                                <li>✅ Review your weak areas only</li>
+                                <li>✅ Get adequate sleep (7-8 hours)</li>
+                                <li>✅ Stay calm and confident!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <span>🎯 Case Law Index (Alphabetical)</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="card-body" style="font-size: 0.75rem;">
+                    <div style="columns: 2; column-gap: 20px;">
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>A</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Adelfa Properties v. CA - Contract to sell</li>
+                                <li>• Arsenio Nunga v. Nunga III - Electronic evidence</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>B</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• BA Finance v. CA - Financial leasing</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>C</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Caltex v. CA - Insurance proceeds</li>
+                                <li>• Chua v. CA - Lease obligations</li>
+                                <li>• Columbia Pictures v. CA - Copyright</li>
+                                <li>• Concept Builders v. NLRC - Piercing veil</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>D</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• De Guzman v. CA - Common carrier liability</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>E</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Eastern Shipping v. IAC - COGSA limitation</li>
+                                <li>• Ejercito v. Sandiganbayan - Bank secrecy</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>G</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Gamboa v. Teves - 60-40 requirement</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>H</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Heirs of Tan Eng Kee v. CA - Partnership dissolution</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>L</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Lim v. Mindanao Wines - Separate personality</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>M</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Mallari v. Prudential Bank - Check payment</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>O</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Ong v. CA - Trust receipts estafa</li>
+                                <li>• Ong v. BPI - Contract to sell</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>P</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• PBC v. CA - Bank-depositor relationship</li>
+                                <li>• Philamcare v. CA - Insurable interest</li>
+                                <li>• Philippine National Bank v. CA - Agency authority</li>
+                                <li>• Premiere Dev. Bank v. CA - Extraordinary diligence</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>R</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Radio Comm. v. IAC - Sale vs. contract to sell</li>
+                                <li>• Republic v. Eugenio - AMLA prosecution</li>
+                                <li>• RCBC v. CIR - Warehouse receipts</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>S</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Samsung v. FEBTC - Forged endorsement</li>
+                                <li>• SEC v. Prosperity.com - Investment contract</li>
+                                <li>• Servicewide v. IAC - Real estate mortgage</li>
+                                <li>• Sesbreño v. CA - Holder in due course</li>
+                            </ul>
+                        </div>
+                        <div style="break-inside: avoid; margin-bottom: 8px;">
+                            <strong>Y</strong>
+                            <ul style="list-style: none; padding-left: 10px;">
+                                <li>• Yulo v. Yang Chiao Cheng - Partnership existence</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <div class="bottom-nav-item active" onclick="scrollToTop()">
+            <div class="bottom-nav-icon">↑</div>
+            <span>Top</span>
+        </div>
+        <div class="bottom-nav-item" onclick="toggleAllCards()">
+            <div class="bottom-nav-icon">≡</div>
+            <span>Expand All</span>
+        </div>
+        <div class="bottom-nav-item" onclick="printContent()">
+            <div class="bottom-nav-icon">🖨</div>
+            <span>Print</span>
+        </div>
+        <div class="bottom-nav-item" onclick="showProgress()">
+            <div class="bottom-nav-icon">📊</div>
+            <span>Progress</span>
+        </div>
+    </div>
+
+    <script>
+        // Tab Navigation
+        document.querySelectorAll('.nav-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+                
+                this.classList.add('active');
+                const sectionId = this.getAttribute('data-section');
+                document.getElementById(sectionId).classList.add('active');
+                
+                scrollToTop();
+            });
+        });
+
+        // Card Toggle
+        function toggleCard(header) {
+            header.classList.toggle('expanded');
+            const body = header.nextElementSibling;
+            body.classList.toggle('show');
+        }
+
+        // Toggle All Cards
+        let allExpanded = false;
+        function toggleAllCards() {
+            const activeSection = document.querySelector('.section.active');
+            const headers = activeSection.querySelectorAll('.card-header');
+            const bodies = activeSection.querySelectorAll('.card-body');
+            
+            if (allExpanded) {
+                headers.forEach(h => h.classList.remove('expanded'));
+                bodies.forEach(b => b.classList.remove('show'));
+                allExpanded = false;
+            } else {
+                headers.forEach(h => h.classList.add('expanded'));
+                bodies.forEach(b => b.classList.add('show'));
+                allExpanded = true;
+            }
+        }
+
+        // Scroll to Top
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Search Functionality
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const activeSection = document.querySelector('.section.active');
+            const cards = activeSection.querySelectorAll('.card');
+            
+            cards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                if (text.includes(searchTerm) || searchTerm === '') {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Save Notes
+        function saveNotes() {
+            const notes = document.getElementById('personalNotes').value;
+            localStorage.setItem('barReviewerNotes', notes);
+            alert('Notes saved successfully! ✓');
+        }
+
+        // Load Notes on page load
+        window.addEventListener('load', function() {
+            const savedNotes = localStorage.getItem('barReviewerNotes');
+            if (savedNotes) {
+                document.getElementById('personalNotes').value = savedNotes;
+            }
+        });
+
+        // Print Content
+        function printContent() {
+            window.print();
+        }
+
+        // Progress Tracker
+        function showProgress() {
+            const completedTopics = localStorage.getItem('completedTopics') || 0;
+            alert(`Study Progress: ${completedTopics} topics completed!\n\nKeep studying! You're doing great! 💪`);
+        }
+
+        // Add print styles
+        const style = document.createElement('style');
+        style.textContent = `
+            @media print {
+                .header, .nav-tabs, .search-bar, .bottom-nav { display: none; }
+                .card-body { display: block !important; }
+                .card { page-break-inside: avoid; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
